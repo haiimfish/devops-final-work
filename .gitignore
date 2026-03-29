@@ -1,0 +1,11 @@
+@"
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+*tfplan*
+*.pem
+"@ | Out-File -FilePath .gitignore -Encoding utf8git add .
